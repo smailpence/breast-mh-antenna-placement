@@ -1,0 +1,38 @@
+# Field data and regenerated results are not distributed with the code.
+# Exception: the shared inputs listed in DATA.md (SAR matrices, target tables).
+data/
+results/*
+!results/E1_2026-11-20/
+results/E1_2026-11-20/*
+!results/E1_2026-11-20/e1_matrices.npz
+!results/E1_2026-11-20/e1_targets.csv
+!results/E1_Y3_2026-11-20/
+results/E1_Y3_2026-11-20/*
+!results/E1_Y3_2026-11-20/e1_targets.csv
+!results/E4_K3_2026-11-20/
+results/E4_K3_2026-11-20/*
+!results/E4_K3_2026-11-20/e4_rule.csv
+!results/E10A_2026-11-22/
+results/E10A_2026-11-22/*
+!results/E10A_2026-11-22/e10a_targets.csv
+pilot0/*
+!pilot0/targets_all.csv
+!pilot0/pilot0_subsets.npz
+
+# Python and numba caches
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.pytest_cache/
+.venv/
+
+# Other arrays (generated locally)
+*.npz
+!results/E1_2026-11-20/e1_matrices.npz
+!pilot0/pilot0_subsets.npz
+
+# Figure outputs written next to the figure scripts
+figures/*.pdf
+figures/*.png
+figures/*_values.csv

@@ -1,0 +1,12 @@
+# Versions installed when the tests were run (Python 3.11.9, Windows 10)
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.11.0
+numba==0.64.0
+cvxpy==1.9.3
+clarabel==0.11.1
+scs==3.3.2
+cmcrameri==1.10
+pytest==9.0.3
+# Optional: SciencePlots 2.2.2 (only for figures/figure_style.py with look="science"; not used by the figure scripts)

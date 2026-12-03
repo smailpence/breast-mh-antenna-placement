@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "breast-mh-antenna-placement: target-specific antenna placement optimization for microwave breast hyperthermia"
+version: 1.0.0
+type: software
+license: MIT
+repository-code: "https://github.com/smailpence/breast-mh-antenna-placement"
+authors:
+  - family-names: Pence
+    given-names: Muhammed Ismail
+    affiliation: "Informatics Institute, Istanbul Technical University"
+keywords:
+  - microwave hyperthermia
+  - antenna placement
+  - treatment planning
+  - sparse generalized eigenvalue problem
+  - branch-and-bound

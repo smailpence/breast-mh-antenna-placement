@@ -2,6 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "breast-mh-antenna-placement: target-specific antenna placement optimization for microwave breast hyperthermia"
 version: 1.0.0
+date-released: 2026-12-03
+doi: 10.5281/zenodo.24777453
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24777453
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24777452
+    description: "All versions (resolves to the latest)"
 type: software
 license: MIT
 repository-code: "https://github.com/smailpence/breast-mh-antenna-placement"

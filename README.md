@@ -1,5 +1,7 @@
 # breast-mh-antenna-placement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777453.svg)](https://doi.org/10.5281/zenodo.24777453)
+
 Code and shared data for the paper "Target-specific antenna placement optimization for microwave breast hyperthermia" by Muhammed Ismail Pence (Informatics Institute, Istanbul Technical University). The manuscript has been submitted to *Computer Methods and Programs in Biomedicine*.
 
 ## What the code does
@@ -110,7 +112,11 @@ Optimization times were measured on an Intel Core i7-10700. The electric fields 
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be added after publication) and the archived release of this repository (see `CITATION.cff`).
+If you use this code, please cite the paper (reference to be added after publication) and the archived release of this repository:
+
+Pence, M. I. (2026). breast-mh-antenna-placement: target-specific antenna placement optimization for microwave breast hyperthermia (version 1.0.0) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.24777453
+
+The DOI [10.5281/zenodo.24777452](https://doi.org/10.5281/zenodo.24777452) always resolves to the latest version. Citation metadata are in `CITATION.cff`.
 
 ## License
 
